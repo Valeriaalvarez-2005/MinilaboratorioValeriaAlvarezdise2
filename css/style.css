@@ -1,0 +1,34 @@
+.demo-card-header-pic .card-header {
+  height: 40vw;
+  background-size: cover;
+  background-position: center;
+  color: #fff;
+}
+.demo-card-header-pic .card-content-padding .date{
+  color: #8e8e93;
+}
+
+.texto_color{
+  color: #2a07f9;
+}
+
+.texto_bold{
+  font-weight: bold;
+}
+
+.texto_centro{
+  text-align: center;
+}
+
+.padding_bottom{
+  padding-bottom: 5px;
+}
+
+.texto_tamano{
+  font-size: large;
+}
+
+.icono{
+  color: #2a07f9;
+  font-size: xx-large;
+}
